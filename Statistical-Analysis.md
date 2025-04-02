@@ -15,5 +15,5 @@ The similar ```_DTW``` notebooks are related to the future lines, showing simila
 
 ## Comparison with MVP
 - [MVP Mixed windows](https://github.com/misantamaria/deepvats-foundation/blob/paper/nbs_pipeline/_paper_MVP_mixed_windows.ipynb). Includes the full analysis of MVP and its comparison to MOMENT best versions. The equivalent without ```_mixed_windows``` has the previous analysis trainig ```n_epochs*n_windows``` using the same size across each iteration of the fine-tuning.
-In case of W&B execution error finding the artifacts, please restore them by executing the files in ```./paper_artifacts``` or create new ones using ```01``` and ```02d``` notebooks in ```nbs_pipeline''' using the default configs for kohls in ```./config/examples```.
+In case of W&B execution error finding the artifacts, please restore them by executing the files in ```./paper_artifacts``` or create new ones using ```01``` and ```02d``` notebooks in ```nbs_pipeline``` using the default configs for kohls in ```./config/examples```.
 In case of error, please contact.
