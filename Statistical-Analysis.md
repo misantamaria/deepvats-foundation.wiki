@@ -14,7 +14,7 @@ The original results are already included in the repository, so you can directly
 The similar ```_DTW``` notebooks are related to the future lines, showing similar results for the loss improvement. The embedding space are currently being analyzed with promising results, being the next step of this analysis for enhancing behaviour detection on time series through MOMENT model.
 
 ## Comparison with MVP
-- [MVP Mixed windows](https://github.com/misantamaria/deepvats-foundation/blob/paper/nbs_pipeline/_paper_MVP_mixed_windows.ipynb). Includes the full analysis of MVP and its comparison to MOMENT best versions. The equivalent without ```_mixed_windows``` has the previous analysis trainig ```n_epochs*n_windows``` using the same size across each iteration of the fine-tuning.
+[MVP Mixed windows](https://github.com/misantamaria/deepvats-foundation/blob/paper/nbs_pipeline/_paper_MVP_mixed_windows.ipynb). Includes the full analysis of MVP and its comparison to MOMENT best versions. The equivalent without ```_mixed_windows``` has the previous analysis trainig ```n_epochs*n_windows``` using the same size across each iteration of the fine-tuning.
 
 
 ## In case of errors
