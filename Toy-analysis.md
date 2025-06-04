@@ -4,6 +4,7 @@ The ```M-Toy``` dataset is a synthetic multivariate time seris available through
 ![image](https://github.com/user-attachments/assets/856549d5-de6b-47ae-ba8f-3089b2cd7661)
 
 In the original research paper, we show how DeepVATS-MTSAE captures the anomalies in two appart points connecting two different clusters:
+
 ![image](https://github.com/user-attachments/assets/23404d77-bb44-4948-898a-53eb9ea60a09)
 
 This detetion was not as clear in the case of MOMENT-MTSAE as shown within the present research.
