@@ -1,4 +1,3 @@
-# S2 analysis
 The ```S2``` time series, generated through the notebooks in ```nbs``` contains two clear anomalies: 
 
 ![image](https://github.com/user-attachments/assets/e8d12ea7-cd75-4389-95c5-8a1b244d7ee4)
