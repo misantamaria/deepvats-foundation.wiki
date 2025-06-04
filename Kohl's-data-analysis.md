@@ -7,6 +7,9 @@ The Kohl's dataset is obtained from [Stumpy - Time series Chains tutorial](https
 This dataset contains two clearly different types of patterns separated in $21$ segments, called peaks and plains (marked in gray):
 ![image](https://github.com/user-attachments/assets/fafb2056-140a-4d1e-90dd-6da76f413d5a)
 
-When analyzed in the first research paper, DeepVATS-MTSAE showed good performance in detecting it's trend and patterns.
+When analyzed in the first research paper, DeepVATS-MTSAE showed good performance in detecting it's patterns, not that well the trend. 
+
+![image](https://github.com/user-attachments/assets/1019a32d-1805-4565-af73-6368b4517d56)
+
 
 In ```paper_imgs``` we show how the result was not the expected for DeepVATS-MOMENT, still much better in efficience and trying to enhance it's performance!
