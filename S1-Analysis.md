@@ -121,4 +121,4 @@ This are the images for S1 for MOMENT used for the research paper without the pr
 
 
 
-
+The rest of images are saved at ```paper_imgs``` folder.
